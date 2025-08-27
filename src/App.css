@@ -1,0 +1,105 @@
+/* Limpieza y estilos base en index.css si es necesario */
+body {
+  background-color: #f4f7f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+/* Contenedor principal de la aplicación */
+.app-container {
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+header h1 {
+  color: #2c3e50;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+/* Estilos del formulario */
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.todo-input {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 2px solid #dfe6e9;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.todo-input:focus {
+  outline: none;
+  border-color: #0984e3;
+}
+
+.todo-button {
+  padding: 12px 20px;
+  background-color: #0984e3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.todo-button:hover {
+  background-color: #0a73c9;
+}
+
+/* Estilos de la Tarea Individual (TodoItem) */
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fdfdfd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  border-left: 5px solid #0984e3;
+  transition: all 0.3s;
+}
+
+.todo-item.completed {
+  border-left-color: #2ecc71;
+  opacity: 0.6;
+}
+
+.todo-text {
+  margin: 0;
+  font-size: 16px;
+}
+
+.todo-item.completed .todo-text {
+  text-decoration: line-through;
+  color: #7f8c8d;
+}
+
+.todo-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  margin-left: 10px;
+  transition: transform 0.2s;
+}
+
+.todo-actions button:hover {
+  transform: scale(1.2);
+}
